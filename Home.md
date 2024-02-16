@@ -1,3 +1,5 @@
+# Architecture
+
 Architecture decisions' log:
 - **2024-02-16:** The application will be hosted on the root path `/web-client/`, for the following reasons:
   - GitHub Pages compatibility, projects are deployed as `<username>.github.io/<repoName>/` UNLESS a [_GitHub Pages Custom Domain_](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/) is used (then we can only deploy directly at root path `<custom_domain>/`, so let's opt-out of this for now)
